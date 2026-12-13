@@ -8,6 +8,8 @@ Make a web app measurably faster before you ship it. An agent skill for Claude C
 npx skills add arm-pz/pre-ship-performance-audit --skill pre-ship-performance-audit
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/pre-ship-performance-audit
+
 Or place `SKILL.md` in your agent's skills directory, for example:
 
 ```bash
